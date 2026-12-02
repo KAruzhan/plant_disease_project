@@ -1,1 +1,0 @@
-# plant_disease_project
