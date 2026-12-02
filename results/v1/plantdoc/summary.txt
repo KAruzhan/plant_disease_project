@@ -1,0 +1,9 @@
+          experiment    n  acc_38way acc_38way_ci95  acc_restricted  crop_acc  macro_f1  pred_into_absent_classes
+      e1_cnn_scratch 2578   0.096587 [0.085, 0.108]        0.118697  0.266098  0.074595                  0.282777
+      e2_cnn_augment 2578   0.099690 [0.089, 0.111]        0.122964  0.271140  0.082718                  0.298681
+e3_resnet18_finetune 2578   0.138092 [0.124, 0.152]        0.160202  0.350659  0.121883                  0.285493
+
+McNemar (exact), paired PlantDoc predictions:
+  e1_cnn_scratch vs e2_cnn_augment: only e1_cnn_scratch correct=97, only e2_cnn_augment correct=105, p=0.62
+  e1_cnn_scratch vs e3_resnet18_finetune: only e1_cnn_scratch correct=82, only e3_resnet18_finetune correct=189, p=6.8e-11
+  e2_cnn_augment vs e3_resnet18_finetune: only e2_cnn_augment correct=100, only e3_resnet18_finetune correct=199, p=1.1e-08

@@ -1,0 +1,9 @@
+          experiment  errors    n      acc         acc_ci95  macro_f1          f1_ci95
+      e1_cnn_scratch      38 8146 0.995335 [0.9937, 0.9967]  0.992638 [0.9892, 0.9953]
+      e2_cnn_augment      51 8146 0.993739 [0.9921, 0.9953]  0.989240 [0.9846, 0.9926]
+e3_resnet18_finetune      34 8146 0.995826 [0.9945, 0.9972]  0.991782 [0.9879, 0.9951]
+
+McNemar (exact) on paired test predictions:
+  e1_cnn_scratch vs e2_cnn_augment: only e1_cnn_scratch correct=34, only e2_cnn_augment correct=21, p=0.105
+  e1_cnn_scratch vs e3_resnet18_finetune: only e1_cnn_scratch correct=22, only e3_resnet18_finetune correct=26, p=0.665
+  e2_cnn_augment vs e3_resnet18_finetune: only e2_cnn_augment correct=17, only e3_resnet18_finetune correct=34, p=0.024

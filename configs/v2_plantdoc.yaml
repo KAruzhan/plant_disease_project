@@ -1,0 +1,24 @@
+# In-domain training on PlantDoc: grouped, stratified 5-fold CV over the cleaned set.
+# Fold k: test = fold k, val = fold k+1 (early stopping), train = other 3 folds.
+# Overrides set model, fold CSV, init (pretrained / init_from) and lr
+name: pd_resnet18_imagenet_f0
+model: resnet18
+pretrained: true
+init_from: null       
+augment: basic
+splits_csv: data/plantdoc/fold0.csv
+data_root: external/plantdoc_cache
+image_size: 224
+seed: 42
+num_workers: 12
+epochs: 30
+early_stop_patience: 8
+optimizer: adamw
+scheduler: cosine
+warmup_epochs: 2
+clip_grad: 1.0
+dropout: 0.3
+drop_path: 0.1
+lr: 1.0e-4
+batch_size: 32
+weight_decay: 0.05

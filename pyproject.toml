@@ -1,0 +1,21 @@
+[project]
+name = "plant-disease-lab-to-field"
+version = "1.0.0"
+description = "CNNs vs. Vision Transformers under lab-to-field shift in plant-disease classification"
+requires-python = ">=3.11,<3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = ["PlantVillage", "external", "runs", "results", "notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "D101", "D103", "ANN001", "ANN201", "ANN202", "ANN204"]
+ignore = ["B905"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["D103"]

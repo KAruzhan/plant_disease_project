@@ -1,0 +1,252 @@
+=== sweep pv_resnet18_basic 06:00
+    best: pv_resnet18_basic_lr0.0003_bs64_wd0.05
+=== sweep pv_resnet50_basic 06:22
+    best: pv_resnet50_basic_lr0.0001_bs64_wd0.05
+=== sweep pv_convnext_tiny_basic 07:04
+    best: pv_convnext_tiny_basic_lr0.0003_bs64_wd0.05
+=== sweep pv_deit_small_basic 08:06
+    best: pv_deit_small_basic_lr0.0001_bs64_wd0.05
+=== sweep pv_swin_tiny_basic 08:48
+    best: pv_swin_tiny_basic_lr0.0001_bs64_wd0.05
+=== train pv_resnet18_bg_lr0.0003_s42 09:57
+=== train pv_resnet50_bg_lr0.0001_s42 10:08
+=== train pv_convnext_tiny_bg_lr0.0003_s42 10:23
+=== train pv_deit_small_bg_lr0.0001_s42 10:44
+=== train pv_swin_tiny_bg_lr0.0001_s42 10:58
+=== train pv_small_cnn_bg_s42 11:22
+=== train pv_deit_small_scratch_s42 11:49
+=== phase 3 eval 12:27
+results in runs/pv_small_cnn_bg_s42/test
+results in runs/pv_deit_small_scratch_s42/test
+results in runs/pv_resnet18_basic_lr0.0003_bs64_wd0.05/test
+results in runs/pv_resnet18_bg_lr0.0003_s42/test
+results in runs/pv_resnet50_basic_lr0.0001_bs64_wd0.05/test
+results in runs/pv_resnet50_bg_lr0.0001_s42/test
+results in runs/pv_convnext_tiny_basic_lr0.0003_bs64_wd0.05/test
+results in runs/pv_convnext_tiny_bg_lr0.0003_s42/test
+results in runs/pv_deit_small_basic_lr0.0001_bs64_wd0.05/test
+results in runs/pv_deit_small_bg_lr0.0001_s42/test
+results in runs/pv_swin_tiny_basic_lr0.0001_bs64_wd0.05/test
+results in runs/pv_swin_tiny_bg_lr0.0001_s42/test
+=== train pd_small_cnn_scratch_f0 12:50
+results in runs/pd_small_cnn_scratch_f0/test
+=== train pd_small_cnn_pv_basic_f0 12:51
+results in runs/pd_small_cnn_pv_basic_f0/test
+=== train pd_small_cnn_pv_bg_f0 12:53
+results in runs/pd_small_cnn_pv_bg_f0/test
+=== train pd_resnet18_imagenet_f0 12:54
+results in runs/pd_resnet18_imagenet_f0/test
+=== train pd_resnet18_pv_basic_f0 12:55
+results in runs/pd_resnet18_pv_basic_f0/test
+=== train pd_resnet18_pv_bg_f0 12:57
+results in runs/pd_resnet18_pv_bg_f0/test
+=== train pd_resnet50_imagenet_f0 12:58
+results in runs/pd_resnet50_imagenet_f0/test
+=== train pd_resnet50_pv_basic_f0 13:00
+results in runs/pd_resnet50_pv_basic_f0/test
+=== train pd_resnet50_pv_bg_f0 13:03
+results in runs/pd_resnet50_pv_bg_f0/test
+=== train pd_convnext_tiny_imagenet_f0 13:05
+results in runs/pd_convnext_tiny_imagenet_f0/test
+=== train pd_convnext_tiny_pv_basic_f0 13:06
+results in runs/pd_convnext_tiny_pv_basic_f0/test
+=== train pd_convnext_tiny_pv_bg_f0 13:09
+results in runs/pd_convnext_tiny_pv_bg_f0/test
+=== train pd_deit_small_imagenet_f0 13:11
+results in runs/pd_deit_small_imagenet_f0/test
+=== train pd_deit_small_pv_basic_f0 13:13
+results in runs/pd_deit_small_pv_basic_f0/test
+=== train pd_deit_small_pv_bg_f0 13:15
+results in runs/pd_deit_small_pv_bg_f0/test
+=== train pd_swin_tiny_imagenet_f0 13:16
+results in runs/pd_swin_tiny_imagenet_f0/test
+=== train pd_swin_tiny_pv_basic_f0 13:19
+results in runs/pd_swin_tiny_pv_basic_f0/test
+=== train pd_swin_tiny_pv_bg_f0 13:22
+results in runs/pd_swin_tiny_pv_bg_f0/test
+=== train pd_small_cnn_scratch_f1 13:25
+results in runs/pd_small_cnn_scratch_f1/test
+=== train pd_small_cnn_pv_basic_f1 13:27
+results in runs/pd_small_cnn_pv_basic_f1/test
+=== train pd_small_cnn_pv_bg_f1 13:28
+results in runs/pd_small_cnn_pv_bg_f1/test
+=== train pd_resnet18_imagenet_f1 13:30
+results in runs/pd_resnet18_imagenet_f1/test
+=== train pd_resnet18_pv_basic_f1 13:31
+results in runs/pd_resnet18_pv_basic_f1/test
+=== train pd_resnet18_pv_bg_f1 13:33
+results in runs/pd_resnet18_pv_bg_f1/test
+=== train pd_resnet50_imagenet_f1 13:34
+results in runs/pd_resnet50_imagenet_f1/test
+=== train pd_resnet50_pv_basic_f1 13:36
+results in runs/pd_resnet50_pv_basic_f1/test
+=== train pd_resnet50_pv_bg_f1 13:38
+results in runs/pd_resnet50_pv_bg_f1/test
+=== train pd_convnext_tiny_imagenet_f1 13:41
+results in runs/pd_convnext_tiny_imagenet_f1/test
+=== train pd_convnext_tiny_pv_basic_f1 13:42
+results in runs/pd_convnext_tiny_pv_basic_f1/test
+=== train pd_convnext_tiny_pv_bg_f1 13:45
+results in runs/pd_convnext_tiny_pv_bg_f1/test
+=== train pd_deit_small_imagenet_f1 13:48
+results in runs/pd_deit_small_imagenet_f1/test
+=== train pd_deit_small_pv_basic_f1 13:49
+results in runs/pd_deit_small_pv_basic_f1/test
+=== train pd_deit_small_pv_bg_f1 13:51
+results in runs/pd_deit_small_pv_bg_f1/test
+=== train pd_swin_tiny_imagenet_f1 13:54
+results in runs/pd_swin_tiny_imagenet_f1/test
+=== train pd_swin_tiny_pv_basic_f1 13:56
+results in runs/pd_swin_tiny_pv_basic_f1/test
+=== train pd_swin_tiny_pv_bg_f1 13:57
+results in runs/pd_swin_tiny_pv_bg_f1/test
+=== train pd_small_cnn_scratch_f2 14:00
+results in runs/pd_small_cnn_scratch_f2/test
+=== train pd_small_cnn_pv_basic_f2 14:01
+results in runs/pd_small_cnn_pv_basic_f2/test
+=== train pd_small_cnn_pv_bg_f2 14:03
+results in runs/pd_small_cnn_pv_bg_f2/test
+=== train pd_resnet18_imagenet_f2 14:05
+results in runs/pd_resnet18_imagenet_f2/test
+=== train pd_resnet18_pv_basic_f2 14:06
+results in runs/pd_resnet18_pv_basic_f2/test
+=== train pd_resnet18_pv_bg_f2 14:07
+results in runs/pd_resnet18_pv_bg_f2/test
+=== train pd_resnet50_imagenet_f2 14:09
+results in runs/pd_resnet50_imagenet_f2/test
+=== train pd_resnet50_pv_basic_f2 14:11
+results in runs/pd_resnet50_pv_basic_f2/test
+=== train pd_resnet50_pv_bg_f2 14:13
+results in runs/pd_resnet50_pv_bg_f2/test
+=== train pd_convnext_tiny_imagenet_f2 14:15
+results in runs/pd_convnext_tiny_imagenet_f2/test
+=== train pd_convnext_tiny_pv_basic_f2 14:18
+results in runs/pd_convnext_tiny_pv_basic_f2/test
+=== train pd_convnext_tiny_pv_bg_f2 14:19
+results in runs/pd_convnext_tiny_pv_bg_f2/test
+=== train pd_deit_small_imagenet_f2 14:22
+results in runs/pd_deit_small_imagenet_f2/test
+=== train pd_deit_small_pv_basic_f2 14:23
+results in runs/pd_deit_small_pv_basic_f2/test
+=== train pd_deit_small_pv_bg_f2 14:26
+results in runs/pd_deit_small_pv_bg_f2/test
+=== train pd_swin_tiny_imagenet_f2 14:27
+results in runs/pd_swin_tiny_imagenet_f2/test
+=== train pd_swin_tiny_pv_basic_f2 14:29
+results in runs/pd_swin_tiny_pv_basic_f2/test
+=== train pd_swin_tiny_pv_bg_f2 14:31
+results in runs/pd_swin_tiny_pv_bg_f2/test
+=== train pd_small_cnn_scratch_f3 14:34
+results in runs/pd_small_cnn_scratch_f3/test
+=== train pd_small_cnn_pv_basic_f3 14:36
+results in runs/pd_small_cnn_pv_basic_f3/test
+=== train pd_small_cnn_pv_bg_f3 14:37
+results in runs/pd_small_cnn_pv_bg_f3/test
+=== train pd_resnet18_imagenet_f3 14:39
+results in runs/pd_resnet18_imagenet_f3/test
+=== train pd_resnet18_pv_basic_f3 14:40
+results in runs/pd_resnet18_pv_basic_f3/test
+=== train pd_resnet18_pv_bg_f3 14:42
+results in runs/pd_resnet18_pv_bg_f3/test
+=== train pd_resnet50_imagenet_f3 14:43
+results in runs/pd_resnet50_imagenet_f3/test
+=== train pd_resnet50_pv_basic_f3 14:45
+results in runs/pd_resnet50_pv_basic_f3/test
+=== train pd_resnet50_pv_bg_f3 14:47
+results in runs/pd_resnet50_pv_bg_f3/test
+=== train pd_convnext_tiny_imagenet_f3 14:49
+results in runs/pd_convnext_tiny_imagenet_f3/test
+=== train pd_convnext_tiny_pv_basic_f3 14:52
+results in runs/pd_convnext_tiny_pv_basic_f3/test
+=== train pd_convnext_tiny_pv_bg_f3 14:54
+results in runs/pd_convnext_tiny_pv_bg_f3/test
+=== train pd_deit_small_imagenet_f3 14:57
+results in runs/pd_deit_small_imagenet_f3/test
+=== train pd_deit_small_pv_basic_f3 14:59
+results in runs/pd_deit_small_pv_basic_f3/test
+=== train pd_deit_small_pv_bg_f3 15:01
+results in runs/pd_deit_small_pv_bg_f3/test
+=== train pd_swin_tiny_imagenet_f3 15:04
+results in runs/pd_swin_tiny_imagenet_f3/test
+=== train pd_swin_tiny_pv_basic_f3 15:05
+results in runs/pd_swin_tiny_pv_basic_f3/test
+=== train pd_swin_tiny_pv_bg_f3 15:08
+results in runs/pd_swin_tiny_pv_bg_f3/test
+=== train pd_small_cnn_scratch_f4 15:11
+results in runs/pd_small_cnn_scratch_f4/test
+=== train pd_small_cnn_pv_basic_f4 15:13
+results in runs/pd_small_cnn_pv_basic_f4/test
+=== train pd_small_cnn_pv_bg_f4 15:14
+results in runs/pd_small_cnn_pv_bg_f4/test
+=== train pd_resnet18_imagenet_f4 15:16
+results in runs/pd_resnet18_imagenet_f4/test
+=== train pd_resnet18_pv_basic_f4 15:17
+results in runs/pd_resnet18_pv_basic_f4/test
+=== train pd_resnet18_pv_bg_f4 15:18
+results in runs/pd_resnet18_pv_bg_f4/test
+=== train pd_resnet50_imagenet_f4 15:19
+results in runs/pd_resnet50_imagenet_f4/test
+=== train pd_resnet50_pv_basic_f4 15:21
+results in runs/pd_resnet50_pv_basic_f4/test
+=== train pd_resnet50_pv_bg_f4 15:23
+results in runs/pd_resnet50_pv_bg_f4/test
+=== train pd_convnext_tiny_imagenet_f4 15:25
+results in runs/pd_convnext_tiny_imagenet_f4/test
+=== train pd_convnext_tiny_pv_basic_f4 15:28
+results in runs/pd_convnext_tiny_pv_basic_f4/test
+=== train pd_convnext_tiny_pv_bg_f4 15:30
+results in runs/pd_convnext_tiny_pv_bg_f4/test
+=== train pd_deit_small_imagenet_f4 15:32
+results in runs/pd_deit_small_imagenet_f4/test
+=== train pd_deit_small_pv_basic_f4 15:35
+results in runs/pd_deit_small_pv_basic_f4/test
+=== train pd_deit_small_pv_bg_f4 15:37
+results in runs/pd_deit_small_pv_bg_f4/test
+=== train pd_swin_tiny_imagenet_f4 15:39
+results in runs/pd_swin_tiny_imagenet_f4/test
+=== train pd_swin_tiny_pv_basic_f4 15:41
+results in runs/pd_swin_tiny_pv_basic_f4/test
+=== train pd_swin_tiny_pv_bg_f4 15:44
+results in runs/pd_swin_tiny_pv_bg_f4/test
+=== train pv_resnet18_basic_lr0.0003_bs64_wd0.05_s43 15:47
+=== train pv_resnet18_bg_lr0.0003_s43 15:54
+=== train pv_resnet50_basic_lr0.0001_bs64_wd0.05_s43 16:06
+=== train pv_resnet50_bg_lr0.0001_s43 16:20
+=== train pv_convnext_tiny_basic_lr0.0003_bs64_wd0.05_s43 16:34
+=== train pv_convnext_tiny_bg_lr0.0003_s43 16:55
+=== train pv_deit_small_basic_lr0.0001_bs64_wd0.05_s43 17:16
+=== train pv_deit_small_bg_lr0.0001_s43 17:30
+=== train pv_swin_tiny_basic_lr0.0001_bs64_wd0.05_s43 17:44
+=== train pv_swin_tiny_bg_lr0.0001_s43 18:07
+=== train pv_resnet18_basic_lr0.0003_bs64_wd0.05_s44 18:31
+=== train pv_resnet18_bg_lr0.0003_s44 18:38
+=== train pv_resnet50_basic_lr0.0001_bs64_wd0.05_s44 18:49
+=== train pv_resnet50_bg_lr0.0001_s44 19:04
+=== train pv_convnext_tiny_basic_lr0.0003_bs64_wd0.05_s44 19:18
+=== train pv_convnext_tiny_bg_lr0.0003_s44 19:39
+=== train pv_deit_small_basic_lr0.0001_bs64_wd0.05_s44 19:59
+=== train pv_deit_small_bg_lr0.0001_s44 20:14
+=== train pv_swin_tiny_basic_lr0.0001_bs64_wd0.05_s44 20:28
+=== train pv_swin_tiny_bg_lr0.0001_s44 20:51
+=== phase 5 eval 21:14
+results in runs/pv_resnet18_basic_lr0.0003_bs64_wd0.05_s43/test
+results in runs/pv_resnet18_bg_lr0.0003_s43/test
+results in runs/pv_resnet18_basic_lr0.0003_bs64_wd0.05_s44/test
+results in runs/pv_resnet18_bg_lr0.0003_s44/test
+results in runs/pv_resnet50_basic_lr0.0001_bs64_wd0.05_s43/test
+results in runs/pv_resnet50_bg_lr0.0001_s43/test
+results in runs/pv_resnet50_basic_lr0.0001_bs64_wd0.05_s44/test
+results in runs/pv_resnet50_bg_lr0.0001_s44/test
+results in runs/pv_convnext_tiny_basic_lr0.0003_bs64_wd0.05_s43/test
+results in runs/pv_convnext_tiny_bg_lr0.0003_s43/test
+results in runs/pv_convnext_tiny_basic_lr0.0003_bs64_wd0.05_s44/test
+results in runs/pv_convnext_tiny_bg_lr0.0003_s44/test
+results in runs/pv_deit_small_basic_lr0.0001_bs64_wd0.05_s43/test
+results in runs/pv_deit_small_bg_lr0.0001_s43/test
+results in runs/pv_deit_small_basic_lr0.0001_bs64_wd0.05_s44/test
+results in runs/pv_deit_small_bg_lr0.0001_s44/test
+results in runs/pv_swin_tiny_basic_lr0.0001_bs64_wd0.05_s43/test
+results in runs/pv_swin_tiny_bg_lr0.0001_s43/test
+results in runs/pv_swin_tiny_basic_lr0.0001_bs64_wd0.05_s44/test
+results in runs/pv_swin_tiny_bg_lr0.0001_s44/test
+=== pipeline finished Mon Nov  2 10:03:21 PM EST 2026

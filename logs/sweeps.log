@@ -1,0 +1,6 @@
+=== e3_resnet18_finetune started Mon Oct 12 10:55:36 AM +05 2026
+=== e3_resnet18_finetune finished Mon Oct 12 12:13:25 PM +05 2026
+=== e1_cnn_scratch started Mon Oct 12 12:13:25 PM +05 2026
+=== e1_cnn_scratch finished Mon Oct 12 02:38:17 PM +05 2026
+=== e2_cnn_augment started Mon Oct 12 02:38:17 PM +05 2026
+=== e2_cnn_augment finished Mon Oct 12 05:09:47 PM +05 2026

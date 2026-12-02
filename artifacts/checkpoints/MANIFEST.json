@@ -1,0 +1,82 @@
+[
+  {
+    "file": "pv_bg_resnet18.pt",
+    "run": "pv_resnet18_bg_lr0.0003_s42",
+    "bytes": 44858699,
+    "sha256": "c7e30ca1e62c534c7714eb6a2f115c27308a2788fae7182bd7dd01ad65ab83de",
+    "test_acc": 0.9932482199852688,
+    "test_macro_f1": 0.9914801013443785
+  },
+  {
+    "file": "pd_resnet18.pt",
+    "run": "pd_resnet18_imagenet_f0",
+    "bytes": 44835467,
+    "sha256": "b247bcbb81f57ebc2c0e0e330677a48378bf3d063be0e531bc255bdd118b0ba2",
+    "test_acc": 0.6381709741550696,
+    "test_macro_f1": 0.6035884023863045
+  },
+  {
+    "file": "pv_bg_resnet50.pt",
+    "run": "pv_resnet50_bg_lr0.0001_s42",
+    "bytes": 94645933,
+    "sha256": "025c8f7727c2c8e8715288a270816d0a8274ba8a11531a3997d59c60fe2fa2ee",
+    "test_acc": 0.9927571814387429,
+    "test_macro_f1": 0.9885570713174735
+  },
+  {
+    "file": "pd_resnet50.pt",
+    "run": "pd_resnet50_imagenet_f0",
+    "bytes": 94555053,
+    "sha256": "5fc40697f11ae8e61ea796340aca0f739416d4d53e305a51c67ac7de754e1261",
+    "test_acc": 0.6381709741550696,
+    "test_macro_f1": 0.6058353141029962
+  },
+  {
+    "file": "pv_bg_convnext_tiny.pt",
+    "run": "pv_convnext_tiny_bg_lr0.0003_s42",
+    "bytes": 111457695,
+    "sha256": "fb1dcf9a5e64dd6afd2bb1a53521b532b153705ef1e04f3f0f3d4a31e41e5faa",
+    "test_acc": 0.9952123741713724,
+    "test_macro_f1": 0.9906447582311513
+  },
+  {
+    "file": "pd_convnext_tiny.pt",
+    "run": "pd_convnext_tiny_imagenet_f0",
+    "bytes": 111423199,
+    "sha256": "55189d73f1be1d86cf19d6fa2087283bcfa19d2bc6ee6ada6e6fd15dba480241",
+    "test_acc": 0.6938369781312127,
+    "test_macro_f1": 0.6569330635357707
+  },
+  {
+    "file": "pv_bg_deit_small.pt",
+    "run": "pv_deit_small_bg_lr0.0001_s42",
+    "bytes": 86772277,
+    "sha256": "90c9023ed9139c7e88c681e317f8ec3527055f02d5b7cf207a052652ef1d7b72",
+    "test_acc": 0.9933709796219004,
+    "test_macro_f1": 0.9894961090119501
+  },
+  {
+    "file": "pd_deit_small.pt",
+    "run": "pd_deit_small_imagenet_f0",
+    "bytes": 86754677,
+    "sha256": "338e8b526afcb36054f8526b43f304e8807c3981eab797f901d38655287e1c79",
+    "test_acc": 0.7137176938369781,
+    "test_macro_f1": 0.687160556776851
+  },
+  {
+    "file": "pv_bg_swin_tiny.pt",
+    "run": "pv_swin_tiny_bg_lr0.0001_s42",
+    "bytes": 110253324,
+    "sha256": "4d80c7b71a66b726dd8fd1abefe147c29f942425b4d00004078343a71e6f5121",
+    "test_acc": 0.9928799410753744,
+    "test_macro_f1": 0.9878779582012743
+  },
+  {
+    "file": "pd_swin_tiny.pt",
+    "run": "pd_swin_tiny_imagenet_f0",
+    "bytes": 110218764,
+    "sha256": "c7d3ad0f8fd83ef54fc09e6bd8b688b92040a678e4cdd57002f03ec784c2431d",
+    "test_acc": 0.7554671968190855,
+    "test_macro_f1": 0.7315299295436427
+  }
+]

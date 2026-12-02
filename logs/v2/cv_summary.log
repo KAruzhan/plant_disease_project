@@ -1,0 +1,78 @@
+        model      family     init    n  acc_mean  acc_std  macro_f1_mean  macro_f1_std  oof_acc   oof_acc_ci95  oof_macro_f1
+    swin_tiny transformer imagenet 2510  0.711921 0.032932       0.689806      0.033165 0.711952 [0.695, 0.730]      0.692678
+convnext_tiny         cnn imagenet 2510  0.705977 0.013516       0.684509      0.019622 0.705976 [0.689, 0.724]      0.685853
+   deit_small transformer imagenet 2510  0.678862 0.021461       0.657016      0.019633 0.678884 [0.661, 0.697]      0.660040
+     resnet50         cnn imagenet 2510  0.664558 0.029392       0.642509      0.033398 0.664542 [0.648, 0.682]      0.646861
+     resnet18         cnn imagenet 2510  0.639850 0.024765       0.612215      0.025414 0.639841 [0.620, 0.660]      0.614027
+convnext_tiny         cnn pv_basic 2510  0.698007 0.027243       0.684188      0.029256 0.698008 [0.680, 0.716]      0.684677
+    swin_tiny transformer pv_basic 2510  0.686041 0.033213       0.666723      0.036546 0.686056 [0.668, 0.706]      0.669290
+     resnet50         cnn pv_basic 2510  0.661733 0.027180       0.637977      0.032225 0.661753 [0.644, 0.681]      0.639348
+   deit_small transformer pv_basic 2510  0.652206 0.021713       0.626455      0.029397 0.652191 [0.634, 0.671]      0.627896
+     resnet18         cnn pv_basic 2510  0.593999 0.024204       0.570294      0.018477 0.594024 [0.576, 0.614]      0.572885
+    small_cnn         cnn pv_basic 2510  0.507591 0.031413       0.476935      0.036537 0.507570 [0.489, 0.527]      0.478175
+    swin_tiny transformer    pv_bg 2510  0.712332 0.037650       0.691616      0.042351 0.712351 [0.694, 0.731]      0.694228
+convnext_tiny         cnn    pv_bg 2510  0.706380 0.030468       0.687630      0.038242 0.706375 [0.689, 0.724]      0.690471
+   deit_small transformer    pv_bg 2510  0.659746 0.019772       0.637799      0.021510 0.659761 [0.641, 0.678]      0.638664
+     resnet50         cnn    pv_bg 2510  0.649803 0.030419       0.624382      0.039198 0.649801 [0.631, 0.668]      0.626467
+     resnet18         cnn    pv_bg 2510  0.608755 0.018837       0.583061      0.016483 0.608765 [0.588, 0.627]      0.584879
+    small_cnn         cnn    pv_bg 2510  0.527885 0.027303       0.500020      0.030830 0.527888 [0.508, 0.548]      0.502108
+    small_cnn         cnn  scratch 2510  0.386057 0.023942       0.333200      0.023399 0.386056 [0.367, 0.403]      0.333780
+      family                      a                      b  acc_a  acc_b  only_a  only_b      p  p_holm
+        init convnext_tiny/imagenet convnext_tiny/pv_basic 0.7060 0.6980     239     219 0.3747  1.0000
+        init convnext_tiny/imagenet    convnext_tiny/pv_bg 0.7060 0.7064     233     234 1.0000  1.0000
+architecture convnext_tiny/imagenet    deit_small/imagenet 0.7060 0.6789     255     187 0.0014  0.0127
+architecture convnext_tiny/imagenet      resnet18/imagenet 0.7060 0.6398     335     169 0.0000  0.0000
+architecture convnext_tiny/imagenet      resnet50/imagenet 0.7060 0.6645     299     195 0.0000  0.0000
+architecture convnext_tiny/imagenet     swin_tiny/imagenet 0.7060 0.7120     223     238 0.5144  1.0000
+        init convnext_tiny/pv_basic    convnext_tiny/pv_bg 0.6980 0.7064     181     202 0.3068  1.0000
+architecture convnext_tiny/pv_basic    deit_small/pv_basic 0.6980 0.6522     307     192 0.0000  0.0000
+architecture convnext_tiny/pv_basic      resnet18/pv_basic 0.6980 0.5940     426     165 0.0000  0.0000
+architecture convnext_tiny/pv_basic      resnet50/pv_basic 0.6980 0.6618     295     204 0.0001  0.0006
+architecture convnext_tiny/pv_basic     small_cnn/pv_basic 0.6980 0.5076     626     148 0.0000  0.0000
+architecture convnext_tiny/pv_basic     swin_tiny/pv_basic 0.6980 0.6861     240     210 0.1715  0.8577
+architecture    convnext_tiny/pv_bg       deit_small/pv_bg 0.7064 0.6598     299     182 0.0000  0.0000
+architecture    convnext_tiny/pv_bg         resnet18/pv_bg 0.7064 0.6088     404     159 0.0000  0.0000
+architecture    convnext_tiny/pv_bg         resnet50/pv_bg 0.7064 0.6498     307     165 0.0000  0.0000
+architecture    convnext_tiny/pv_bg        small_cnn/pv_bg 0.7064 0.5279     593     145 0.0000  0.0000
+architecture    convnext_tiny/pv_bg        swin_tiny/pv_bg 0.7064 0.7124     197     212 0.4888  1.0000
+        init    deit_small/imagenet    deit_small/pv_basic 0.6789 0.6522     259     192 0.0019  0.0241
+        init    deit_small/imagenet       deit_small/pv_bg 0.6789 0.6598     263     215 0.0315  0.3147
+architecture    deit_small/imagenet      resnet18/imagenet 0.6789 0.6398     316     218 0.0000  0.0003
+architecture    deit_small/imagenet      resnet50/imagenet 0.6789 0.6645     285     249 0.1298  0.7788
+architecture    deit_small/imagenet     swin_tiny/imagenet 0.6789 0.7120     190     273 0.0001  0.0014
+        init    deit_small/pv_basic       deit_small/pv_bg 0.6522 0.6598     206     225 0.3859  1.0000
+architecture    deit_small/pv_basic      resnet18/pv_basic 0.6522 0.5940     372     226 0.0000  0.0000
+architecture    deit_small/pv_basic      resnet50/pv_basic 0.6522 0.6618     255     279 0.3196  1.0000
+architecture    deit_small/pv_basic     small_cnn/pv_basic 0.6522 0.5076     526     163 0.0000  0.0000
+architecture    deit_small/pv_basic     swin_tiny/pv_basic 0.6522 0.6861     199     284 0.0001  0.0014
+architecture       deit_small/pv_bg         resnet18/pv_bg 0.6598 0.6088     356     228 0.0000  0.0000
+architecture       deit_small/pv_bg         resnet50/pv_bg 0.6598 0.6498     273     248 0.2930  1.0000
+architecture       deit_small/pv_bg        small_cnn/pv_bg 0.6598 0.5279     503     172 0.0000  0.0000
+architecture       deit_small/pv_bg        swin_tiny/pv_bg 0.6598 0.7124     177     309 0.0000  0.0000
+        init      resnet18/imagenet      resnet18/pv_basic 0.6398 0.5940     316     201 0.0000  0.0000
+        init      resnet18/imagenet         resnet18/pv_bg 0.6398 0.6088     299     221 0.0007  0.0108
+architecture      resnet18/imagenet      resnet50/imagenet 0.6398 0.6645     205     267 0.0049  0.0395
+architecture      resnet18/imagenet     swin_tiny/imagenet 0.6398 0.7120     184     365 0.0000  0.0000
+        init      resnet18/pv_basic         resnet18/pv_bg 0.5940 0.6088     239     276 0.1126  0.9245
+architecture      resnet18/pv_basic      resnet50/pv_basic 0.5940 0.6618     170     340 0.0000  0.0000
+architecture      resnet18/pv_basic     small_cnn/pv_basic 0.5940 0.5076     443     226 0.0000  0.0000
+architecture      resnet18/pv_basic     swin_tiny/pv_basic 0.5940 0.6861     192     423 0.0000  0.0000
+architecture         resnet18/pv_bg         resnet50/pv_bg 0.6088 0.6498     193     296 0.0000  0.0001
+architecture         resnet18/pv_bg        small_cnn/pv_bg 0.6088 0.5279     434     231 0.0000  0.0000
+architecture         resnet18/pv_bg        swin_tiny/pv_bg 0.6088 0.7124     161     421 0.0000  0.0000
+        init      resnet50/imagenet      resnet50/pv_basic 0.6645 0.6618     264     257 0.7927  1.0000
+        init      resnet50/imagenet         resnet50/pv_bg 0.6645 0.6498     262     225 0.1027  0.9245
+architecture      resnet50/imagenet     swin_tiny/imagenet 0.6645 0.7120     212     331 0.0000  0.0000
+        init      resnet50/pv_basic         resnet50/pv_bg 0.6618 0.6498     227     197 0.1589  1.0000
+architecture      resnet50/pv_basic     small_cnn/pv_basic 0.6618 0.5076     547     160 0.0000  0.0000
+architecture      resnet50/pv_basic     swin_tiny/pv_basic 0.6618 0.6861     229     290 0.0084  0.0587
+architecture         resnet50/pv_bg        small_cnn/pv_bg 0.6498 0.5279     493     187 0.0000  0.0000
+architecture         resnet50/pv_bg        swin_tiny/pv_bg 0.6498 0.7124     167     324 0.0000  0.0000
+        init     small_cnn/pv_basic        small_cnn/pv_bg 0.5076 0.5279     202     253 0.0190  0.2088
+        init     small_cnn/pv_basic      small_cnn/scratch 0.5076 0.3861     475     170 0.0000  0.0000
+architecture     small_cnn/pv_basic     swin_tiny/pv_basic 0.5076 0.6861     174     622 0.0000  0.0000
+        init        small_cnn/pv_bg      small_cnn/scratch 0.5279 0.3861     524     168 0.0000  0.0000
+architecture        small_cnn/pv_bg        swin_tiny/pv_bg 0.5279 0.7124     164     627 0.0000  0.0000
+        init     swin_tiny/imagenet     swin_tiny/pv_basic 0.7120 0.6861     268     203 0.0031  0.0378
+        init     swin_tiny/imagenet        swin_tiny/pv_bg 0.7120 0.7124     239     240 1.0000  1.0000
+        init     swin_tiny/pv_basic        swin_tiny/pv_bg 0.6861 0.7124     173     239 0.0013  0.0187

@@ -1,0 +1,19 @@
+# E2: same small CNN, with training-time augmentation
+name: e2_cnn_augment
+model: small_cnn
+pretrained: false
+augment: true
+splits_csv: data/splits.csv
+data_root: PlantVillage
+image_size: 224
+seed: 42
+num_workers: 8
+epochs: 25
+early_stop_patience: 5
+lr_patience: 2
+lr_factor: 0.1
+dropout: 0.3
+# defaults; tuned over lr {1e-3, 3e-4}, batch_size {32, 64}, weight_decay {0, 1e-4}
+lr: 1.0e-3
+batch_size: 64
+weight_decay: 0.0

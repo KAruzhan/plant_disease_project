@@ -1,0 +1,24 @@
+                                   experiment       model augment    n  acc_38way acc_38way_ci95  acc_restricted  crop_acc  macro_f1  pred_into_absent_classes  acc_clean
+    pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05 resnet50_v2   basic 2578   0.195500 [0.180, 0.211]        0.256788  0.382079  0.190890                  0.358417   0.196016
+pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05_s43 resnet50_v2   basic 2578   0.205586 [0.190, 0.221]        0.258728  0.399922  0.199300                  0.313809   0.205179
+pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05_s44 resnet50_v2   basic 2578   0.226920 [0.210, 0.244]        0.269589  0.414275  0.217162                  0.235454   0.227490
+               pv_resnet50_v2_bg_lr0.0001_s42 resnet50_v2      bg 2578   0.261831 [0.244, 0.280]        0.322731  0.465477  0.256988                  0.277735   0.261753
+               pv_resnet50_v2_bg_lr0.0001_s43 resnet50_v2      bg 2578   0.270753 [0.254, 0.287]        0.316912  0.468192  0.260069                  0.235066   0.271315
+               pv_resnet50_v2_bg_lr0.0001_s44 resnet50_v2      bg 2578   0.280062 [0.263, 0.297]        0.311094  0.488363  0.252911                  0.162917   0.281275
+
+McNemar (exact), paired PlantDoc predictions:
+  pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05 vs pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05_s43: only pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05 correct=122, only pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05_s43 correct=148, p=0.13
+  pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05 vs pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05_s44: only pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05 correct=110, only pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05_s44 correct=191, p=3.5e-06
+  pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05 vs pv_resnet50_v2_bg_lr0.0001_s42: only pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05 correct=127, only pv_resnet50_v2_bg_lr0.0001_s42 correct=298, p=6.2e-17
+  pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05 vs pv_resnet50_v2_bg_lr0.0001_s43: only pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05 correct=113, only pv_resnet50_v2_bg_lr0.0001_s43 correct=307, p=8.4e-22
+  pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05 vs pv_resnet50_v2_bg_lr0.0001_s44: only pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05 correct=102, only pv_resnet50_v2_bg_lr0.0001_s44 correct=320, p=2.8e-27
+  pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05_s43 vs pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05_s44: only pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05_s43 correct=138, only pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05_s44 correct=193, p=0.0029
+  pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05_s43 vs pv_resnet50_v2_bg_lr0.0001_s42: only pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05_s43 correct=140, only pv_resnet50_v2_bg_lr0.0001_s42 correct=285, p=1.7e-12
+  pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05_s43 vs pv_resnet50_v2_bg_lr0.0001_s43: only pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05_s43 correct=127, only pv_resnet50_v2_bg_lr0.0001_s43 correct=295, p=1.7e-16
+  pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05_s43 vs pv_resnet50_v2_bg_lr0.0001_s44: only pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05_s43 correct=124, only pv_resnet50_v2_bg_lr0.0001_s44 correct=316, p=2.1e-20
+  pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05_s44 vs pv_resnet50_v2_bg_lr0.0001_s42: only pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05_s44 correct=190, only pv_resnet50_v2_bg_lr0.0001_s42 correct=280, p=3.8e-05
+  pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05_s44 vs pv_resnet50_v2_bg_lr0.0001_s43: only pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05_s44 correct=162, only pv_resnet50_v2_bg_lr0.0001_s43 correct=275, p=7.2e-08
+  pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05_s44 vs pv_resnet50_v2_bg_lr0.0001_s44: only pv_resnet50_v2_basic_lr0.0001_bs64_wd0.05_s44 correct=155, only pv_resnet50_v2_bg_lr0.0001_s44 correct=292, p=9e-11
+  pv_resnet50_v2_bg_lr0.0001_s42 vs pv_resnet50_v2_bg_lr0.0001_s43: only pv_resnet50_v2_bg_lr0.0001_s42 correct=169, only pv_resnet50_v2_bg_lr0.0001_s43 correct=192, p=0.25
+  pv_resnet50_v2_bg_lr0.0001_s42 vs pv_resnet50_v2_bg_lr0.0001_s44: only pv_resnet50_v2_bg_lr0.0001_s42 correct=141, only pv_resnet50_v2_bg_lr0.0001_s44 correct=188, p=0.011
+  pv_resnet50_v2_bg_lr0.0001_s43 vs pv_resnet50_v2_bg_lr0.0001_s44: only pv_resnet50_v2_bg_lr0.0001_s43 correct=162, only pv_resnet50_v2_bg_lr0.0001_s44 correct=186, p=0.22

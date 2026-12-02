@@ -1,0 +1,24 @@
+PlantVillage test: 5527 of 8146 images in the 27 shared classes; PlantDoc clean: 2510 images
+finished resnet18
+finished resnet50
+finished convnext_tiny
+finished deit_small
+finished swin_tiny
+                       acc_mean        macro_f1_mean       
+test                         PD     PV            PD     PV
+model         train                                        
+convnext_tiny PD          0.706  0.469         0.685  0.485
+              PV-basic    0.270  0.997         0.243  0.996
+              PV-bg       0.317  0.994         0.279  0.992
+deit_small    PD          0.679  0.435         0.657  0.430
+              PV-basic    0.245  0.998         0.214  0.998
+              PV-bg       0.296  0.993         0.251  0.991
+resnet18      PD          0.640  0.385         0.612  0.341
+              PV-basic    0.165  0.996         0.138  0.994
+              PV-bg       0.234  0.992         0.210  0.990
+resnet50      PD          0.665  0.426         0.643  0.399
+              PV-basic    0.194  0.998         0.177  0.998
+              PV-bg       0.269  0.993         0.232  0.991
+swin_tiny     PD          0.712  0.447         0.690  0.430
+              PV-basic    0.264  0.997         0.239  0.997
+              PV-bg       0.328  0.994         0.282  0.991

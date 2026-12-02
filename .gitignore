@@ -1,0 +1,61 @@
+# Environments and caches
+.venv/
+.venv_*/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Datasets: download with `make data`
+PlantVillage/
+external/
+
+# Checkpoints and large arrays
+artifacts/*
+!artifacts/checkpoints/
+artifacts/checkpoints/*
+!artifacts/checkpoints/MANIFEST.json
+*.pt
+*.npy
+*.npz
+
+# Runs
+runs/*/*
+!runs/*/config.json
+!runs/*/history.csv
+!runs/*/val_summary.json
+!runs/*/test/
+runs/*/test/*
+!runs/*/test/metrics.json
+!runs/*/test/per_class.csv
+
+# Per-image outputs
+results/v2/bg_swap/*_predictions.csv
+results/v2/plantdoc/*_predictions.csv
+results/v2/resnet50_control/plantdoc/*_predictions.csv
+results/v2/cross/
+results/v2/resnet50_control/cv_runs/
+
+# Logs
+logs/*.log
+!logs/sweeps.log
+!logs/finalize.log
+!logs/v2_bias_probe.log
+logs/v2/*
+!logs/v2/resnet50_control/
+logs/v2/resnet50_control/*
+!logs/v2/resnet50_control/summary.log
+!logs/v2/pipeline.log
+!logs/v2/cv_summary.log
+!logs/v2/summarize.log
+!logs/v2/eval_cross.log
+
+
+scripts/status.sh
+
+
+data/
+runs/
+report/
+trash/

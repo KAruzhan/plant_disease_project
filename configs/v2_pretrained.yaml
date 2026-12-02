@@ -1,0 +1,30 @@
+# v2 protocol for all ImageNet-1k pretrained models on PlantVillage 
+# One shared recipe for CNNs and Transformers: AdamW + cosine schedule with 1 warm-up epoch,
+# selected over a learning-rate grid on validation macro-F1. Model/augmentation set by overrides:
+#   python -m src.sweep --config configs/v2_pretrained.yaml model=deit_small name=pv_deit_small_basic
+name: pv_resnet18_basic
+model: resnet18
+pretrained: true
+augment: basic  # bg
+bg_p: 0.8
+splits_csv: data/splits.csv
+data_root: PlantVillage
+image_size: 224
+seed: 42
+num_workers: 12
+epochs: 15
+early_stop_patience: 5
+optimizer: adamw
+scheduler: cosine
+warmup_epochs: 1
+clip_grad: 1.0
+dropout: 0.3
+drop_path: 0.1
+label_smoothing: 0.0
+lr: 1.0e-4
+batch_size: 64
+weight_decay: 0.05
+grid:
+  lr: [3.0e-4, 1.0e-4, 3.0e-5]
+  batch_size: [64]
+  weight_decay: [0.05]

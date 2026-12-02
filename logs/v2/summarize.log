@@ -1,0 +1,17 @@
+             model augment   protocol  n_seeds  pv_test_acc  pd_zeroshot_acc  pd_zeroshot_acc_std  swap_texture_acc  swap_leaf_removed_acc  plantdoc_ece_ts  auroc_energy
+         small_cnn   basic  v1 (Adam)        1       0.9937           0.0997                  NaN            0.4095                 0.1419           0.7115        0.9371
+         small_cnn      bg  v1 (Adam)        1       0.9871           0.1420                  NaN            0.9833                 0.0449           0.5024        0.9810
+         small_cnn    none  v1 (Adam)        1       0.9953           0.0966                  NaN            0.3699                 0.1013           0.6885        0.9196
+          resnet18   basic  v1 (Adam)        1       0.9958           0.1377                  NaN            0.5996                 0.3205           0.6291        0.9707
+          resnet18   basic v2 (AdamW)        3       0.9961           0.1416               0.0068            0.6336                 0.2697           0.5699        0.9800
+          resnet18      bg v2 (AdamW)        3       0.9928           0.1938               0.0230            0.9903                 0.1609           0.4900        0.9622
+          resnet50   basic v2 (AdamW)        3       0.9982           0.1593               0.0115            0.7827                 0.2113           0.6021        0.9690
+          resnet50      bg v2 (AdamW)        3       0.9937           0.2179               0.0194            0.9912                 0.1573           0.4997        0.9472
+     convnext_tiny   basic v2 (AdamW)        3       0.9973           0.2303               0.0199            0.8883                 0.3297           0.4681        0.9913
+     convnext_tiny      bg v2 (AdamW)        3       0.9944           0.2793               0.0098            0.9934                 0.1477           0.4526        0.9796
+deit_small_scratch   basic v2 (AdamW)        1       0.9815           0.0586                  NaN            0.2607                 0.1208           0.6479        0.9703
+        deit_small   basic v2 (AdamW)        3       0.9976           0.2062               0.0049            0.8495                 0.3276           0.5463        0.9909
+        deit_small      bg v2 (AdamW)        3       0.9933           0.2483               0.0080            0.9910                 0.1534           0.5029        0.9765
+         swin_tiny   basic v2 (AdamW)        3       0.9974           0.2180               0.0203            0.8361                 0.3044           0.4852        0.9933
+         swin_tiny      bg v2 (AdamW)        3       0.9940           0.2883               0.0128            0.9925                 0.1635           0.4419        0.9827
+wrote tables and figures to /home/aruzhan/plant/results/v2

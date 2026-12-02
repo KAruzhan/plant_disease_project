@@ -1,0 +1,16 @@
+true,pred,count_per_model
+Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,31.4
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,30.0
+Tomato___Septoria_leaf_spot,Tomato___Bacterial_spot,28.6
+Potato___Early_blight,Potato___Late_blight,23.4
+Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,22.2
+Tomato___Late_blight,Potato___Late_blight,17.8
+Potato___Late_blight,Tomato___Late_blight,16.8
+Potato___Early_blight,Tomato___Early_blight,16.4
+Tomato___Early_blight,Tomato___Bacterial_spot,12.2
+Potato___Late_blight,Potato___Early_blight,11.8
+Tomato___Early_blight,Tomato___Septoria_leaf_spot,10.4
+"Pepper,_bell___Bacterial_spot","Pepper,_bell___healthy",10.0
+Tomato___Tomato_mosaic_virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,10.0
+Tomato___Early_blight,Potato___Early_blight,9.2
+Corn_(maize)___Common_rust_,Corn_(maize)___Northern_Leaf_Blight,9.0

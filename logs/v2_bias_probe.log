@@ -1,0 +1,19 @@
+{'features': 'background_only', 'classifier': 'logreg', 'test_acc': 0.7094279400932973, 'test_macro_f1': 0.635827158963779, 'chance': 0.02631578947368421, 'majority': np.float64(0.10132842299092464), 'seconds': 249}
+{'features': 'background_only', 'classifier': 'gbm', 'test_acc': 0.8504787625828627, 'test_macro_f1': 0.7892338669772228, 'chance': 0.02631578947368421, 'majority': np.float64(0.10132842299092464), 'seconds': 65}
+{'features': 'background_only', 'classifier': 'svm_rbf', 'test_acc': 0.7603731892953597, 'test_macro_f1': 0.6796039014810547, 'chance': 0.02631578947368421, 'majority': np.float64(0.10132842299092464), 'seconds': 170}
+{'features': 'background_only_no_area', 'classifier': 'logreg', 'test_acc': 0.648416400687454, 'test_macro_f1': 0.5639819001589639, 'chance': 0.02631578947368421, 'majority': np.float64(0.10132842299092464), 'seconds': 277}
+{'features': 'background_only_no_area', 'classifier': 'gbm', 'test_acc': 0.8325558556346673, 'test_macro_f1': 0.7685014501448172, 'chance': 0.02631578947368421, 'majority': np.float64(0.10132842299092464), 'seconds': 81}
+{'features': 'background_only_no_area', 'classifier': 'svm_rbf', 'test_acc': 0.7101644979130862, 'test_macro_f1': 0.6235160934329301, 'chance': 0.02631578947368421, 'majority': np.float64(0.10132842299092464), 'seconds': 226}
+{'features': 'leaf_only', 'classifier': 'logreg', 'test_acc': 0.7860299533513381, 'test_macro_f1': 0.7261706982896694, 'chance': 0.02631578947368421, 'majority': np.float64(0.10132842299092464), 'seconds': 359}
+{'features': 'leaf_only', 'classifier': 'gbm', 'test_acc': 0.7176528357476062, 'test_macro_f1': 0.6199128319304051, 'chance': 0.02631578947368421, 'majority': np.float64(0.10132842299092464), 'seconds': 19}
+{'features': 'leaf_only', 'classifier': 'svm_rbf', 'test_acc': 0.8583353793272772, 'test_macro_f1': 0.8093917749217823, 'chance': 0.02631578947368421, 'majority': np.float64(0.10132842299092464), 'seconds': 177}
+               features classifier  test_acc  test_macro_f1   chance  majority  seconds
+        background_only     logreg  0.709428       0.635827 0.026316  0.101328      249
+        background_only        gbm  0.850479       0.789234 0.026316  0.101328       65
+        background_only    svm_rbf  0.760373       0.679604 0.026316  0.101328      170
+background_only_no_area     logreg  0.648416       0.563982 0.026316  0.101328      277
+background_only_no_area        gbm  0.832556       0.768501 0.026316  0.101328       81
+background_only_no_area    svm_rbf  0.710164       0.623516 0.026316  0.101328      226
+              leaf_only     logreg  0.786030       0.726171 0.026316  0.101328      359
+              leaf_only        gbm  0.717653       0.619913 0.026316  0.101328       19
+              leaf_only    svm_rbf  0.858335       0.809392 0.026316  0.101328      177

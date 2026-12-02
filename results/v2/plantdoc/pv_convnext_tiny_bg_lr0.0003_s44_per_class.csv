@@ -1,0 +1,29 @@
+plantdoc_class,acc,count
+Apple Scab Leaf,0.20430107526881722,93
+Apple leaf,0.13186813186813187,91
+Apple rust leaf,0.1348314606741573,89
+Bell_pepper leaf,0.26229508196721313,61
+Bell_pepper leaf spot,0.2112676056338028,71
+Blueberry leaf,0.23931623931623933,117
+Cherry leaf,0.03508771929824561,57
+Corn Gray leaf spot,0.5,68
+Corn leaf blight,0.28125,192
+Corn rust leaf,0.4051724137931034,116
+Peach leaf,0.026785714285714284,112
+Potato leaf early blight,0.06837606837606838,117
+Potato leaf late blight,0.14285714285714285,105
+Raspberry leaf,0.42857142857142855,119
+Soyabean leaf,0.015384615384615385,65
+Squash Powdery mildew leaf,0.7230769230769231,130
+Strawberry leaf,0.21875,96
+Tomato Early blight leaf,0.2159090909090909,88
+Tomato Septoria leaf spot,0.33774834437086093,151
+Tomato leaf,0.06349206349206349,63
+Tomato leaf bacterial spot,0.0,110
+Tomato leaf late blight,0.8558558558558559,111
+Tomato leaf mosaic virus,0.1111111111111111,54
+Tomato leaf yellow virus,0.17105263157894737,76
+Tomato mold leaf,0.07692307692307693,91
+Tomato two spotted spider mites leaf,0.0,2
+grape leaf,0.5942028985507246,69
+grape leaf black rot,0.484375,64
