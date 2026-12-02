@@ -40,22 +40,58 @@ Or run the whole pipeline (`data`, `prepare`, `train`, `evaluate`) with one comm
 make all
 ```
 
+## Checkpoints
+
+The final checkpoints are attached to the [`v1.0` release](https://github.com/KAruzhan/plant_disease_project/releases/tag/v1.0). Download them and check their SHA-256 hashes with:
+
+```bash
+make checkpoints
+```
+
+This saves them to `artifacts/checkpoints/` (it uses the GitHub CLI if installed, otherwise `curl`). `artifacts/checkpoints/MANIFEST.json` lists each file's source run, hash and test metrics.
+
+| File | Training |
+|---|---|
+| `pv_bg_<model>.pt` | PlantVillage with background randomization, seed 42 |
+| `pd_<model>.pt` | PlantDoc fine-tuning from ImageNet weights, fold 0 |
+
+`<model>` is one of `resnet18`, `resnet50`, `convnext_tiny`, `deit_small` or `swin_tiny`. To classify a leaf image:
+
+```bash
+.venv/bin/python -m src.predict --checkpoint artifacts/checkpoints/pv_bg_swin_tiny.pt path/to/leaf.jpg
+```
+
+## Reproducibility
+
+- Dependencies are pinned in `requirements.txt` (and `requirements-dev.txt` for tests and linting).
+- Random seeds are fixed (`seed: 42` in `configs/`). `set_seed` in `src/utils.py` seeds Python, NumPy and PyTorch (CPU and CUDA). Data splits and PlantDoc folds also use seed 42. Repeated PlantVillage runs use seeds 42, 43 and 44.
+- Dataset downloads are pinned to fixed revisions.
+- GPU training is not bit-for-bit deterministic, so retrained metrics can differ slightly from the reported ones.
 
 ## Results
 
- `results/v2/cross_grid.csv`   Accuracy and macro-F1 for each model, training domain and test domain  
-  `results/v2/main_table.csv`   Lab, field, background-swap and reliability metrics  
-  `results/v2/plantdoc_cv/`   PlantDoc 5-fold results and significance tests  
-  `results/v2/fig_*.png`   Report figures  
-  `results/v1/`   Baseline experiments that motivated the study  
+| Path | Contents |
+|---|---|
+| `results/v2/cross_grid.csv` | Accuracy and macro-F1 for each model, training domain and test domain |
+| `results/v2/main_table.csv` | Lab, field, background-swap and reliability metrics |
+| `results/v2/plantdoc_cv/` | PlantDoc 5-fold results and significance tests |
+| `results/v2/fig_*.png` | Report figures |
+| `results/v1/` | Baseline experiments that motivated the study |
+| `logs/` | Pipeline and training summary logs |
 
 ## Repository layout
 
 ```text
+artifacts/   checkpoint manifest (checkpoints are in the v1.0 release)
 configs/     experiment configurations
+logs/        pipeline and training summary logs
 notebooks/   demo of the data, a trained model and its errors
 results/     metrics tables and figures
 scripts/     data download and pipeline scripts
 src/         datasets, models, training and evaluation
 tests/       unit tests
 ```
+
+## License
+
+The code is released under the MIT License (see `LICENSE`). Each dataset keeps its own license. Pretrained weights come from torchvision and timm under their own licenses.

@@ -1,5 +1,5 @@
 PY ?= .venv/bin/python
-GITHUB_REPO ?= OWNER/REPO
+GITHUB_REPO ?= KAruzhan/plant_disease_project
 
 .PHONY: help setup data prepare train evaluate results control all test lint format artifacts checkpoints
 
